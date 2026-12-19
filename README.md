@@ -68,7 +68,6 @@ I treat AI as part of the product rather than something to strip out before ship
 </p>
 
 <sub>Currently consolidating: TypeScript, Fastify, Prisma, PostgreSQL.</sub>
-</div>
 
 ## Contact
 
@@ -76,7 +75,7 @@ Open to **freelance work and collaborations**, mainly full-stack SaaS and automa
 
 <p>
   <img alt="LinkedIn, currently in development" src="https://img.shields.io/badge/LinkedIn-in_progress-8B949E?style=flat-square&logo=linkedin&logoColor=white">
-  <img alt="Email" src="https://img.shields.io/badge/Email-<a href="mailto:than.baudrand@proton.me><img alt="Email Ethan Baudrand" src="https://img.shields.io/badge/Email-me-30363D?style=flat-square&logo=gmail&logoColor=white"></a>-8B949E?style=flat-square&logo=gmail&logoColor=white">
+  <a href="mailto:ethan.baudrand@proton.me"><img alt="Email Ethan Baudrand" src="https://img.shields.io/badge/Email-ethan.baudrand%40proton.me-30363D?style=flat-square&logo=protonmail&logoColor=white"></a>
 </p>
 
 <!-- ============================================================
