@@ -108,10 +108,7 @@ TV game shows rebuilt as a real-time multiplayer web app, with dictionary APIs a
 Open to **freelance work and collaborations**, mainly full-stack SaaS and automation. Fastest way to reach me is GitHub for now.
 
 <p>
-  <a href="https://github.com/ethanbdrd"><img alt="Ethan Baudrand on GitHub" src="https://img.shields.io/badge/GitHub-ethanbdrd-30363D?style=flat-square&logo=github&logoColor=white"></a>
-  <img alt="Portfolio, currently in development" src="https://img.shields.io/badge/Portfolio-in_progress-8B949E?style=flat-square&logo=vercel&logoColor=white">
   <img alt="LinkedIn, currently in development" src="https://img.shields.io/badge/LinkedIn-in_progress-8B949E?style=flat-square&logo=linkedin&logoColor=white">
-  <img alt="X account, currently in development" src="https://img.shields.io/badge/X-in_progress-8B949E?style=flat-square&logo=x&logoColor=white">
   <img alt="Email, currently in development" src="https://img.shields.io/badge/Email-in_progress-8B949E?style=flat-square&logo=gmail&logoColor=white">
 </p>
 
@@ -119,10 +116,8 @@ Open to **freelance work and collaborations**, mainly full-stack SaaS and automa
      LIENS À ACTIVER — remplace la ligne "in_progress" ci-dessus
      par la ligne correspondante, une fois le lien créé.
 
-<a href="https://TON-PORTFOLIO.com"><img alt="Ethan Baudrand's portfolio" src="https://img.shields.io/badge/Portfolio-ethanbaudrand-30363D?style=flat-square&logo=vercel&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/TON-PSEUDO/"><img alt="Ethan Baudrand on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ethan_Baudrand-30363D?style=flat-square&logo=linkedin&logoColor=white"></a>
-<a href="https://x.com/TON-PSEUDO"><img alt="Ethan Baudrand on X" src="https://img.shields.io/badge/X-@TON--PSEUDO-30363D?style=flat-square&logo=x&logoColor=white"></a>
-<a href="mailto:TON-MAIL@exemple.com"><img alt="Email Ethan Baudrand" src="https://img.shields.io/badge/Email-me-30363D?style=flat-square&logo=gmail&logoColor=white"></a>
+<a href="mailto:than.baudrand@proton.me><img alt="Email Ethan Baudrand" src="https://img.shields.io/badge/Email-me-30363D?style=flat-square&logo=gmail&logoColor=white"></a>
 
      SI PIPELINE CLIPS EST PRIVÉ — remplace la ligne titre du projet par :
 **Pipeline Clips** — *private*
