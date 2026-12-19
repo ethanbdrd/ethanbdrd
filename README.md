@@ -68,39 +68,6 @@ I treat AI as part of the product rather than something to strip out before ship
 </p>
 
 <sub>Currently consolidating: TypeScript, Fastify, Prisma, PostgreSQL.</sub>
-
-## Projects
-
-**Tampyo** — *private, in active development*<br>
-Loyalty-card SaaS for local merchants: Apple Wallet & Google Wallet passes, merchant dashboard, cashier scanning app, push updates, GDPR-compliant. Built solo across a Turborepo monorepo.<br>
-<sub>`TypeScript` `Fastify` `Next.js` `PostgreSQL` `Prisma` `Supabase`</sub>
-
-**[Sol Trader](https://github.com/ethanbdrd/SolTrader)**<br>
-On-chain analysis engine for Solana. It aggregates blockchain signals into a read on the market, scores long/short setups for leveraged entries, and pushes alerts straight to Telegram. Runs on a GitHub Actions schedule — no server, no infrastructure bill.<br>
-<sub>`Python` `Solana` `Telegram Bot API` `GitHub Actions`</sub>
-
-**[Pipeline Clips](https://github.com/ethanbdrd/PipelineClips)**<br>
-End-to-end short-form video pipeline: it sources videos, reframes them to vertical, burns in subtitles, and publishes to YouTube Shorts automatically. A second mode generates original shorts from scratch and posts them on the same schedule.<br>
-<sub>`Python` `FFmpeg` `YouTube Data API`</sub>
-
-**[OptiMot](https://github.com/0xnohan/OptiMot)**<br>
-TV game shows rebuilt as a real-time multiplayer web app, with dictionary APIs and live rounds. University project, built as a team.<br>
-<sub>`Python` `Flask` `Socket.IO`</sub>
-
-## Stats
-
-<div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ethanbdrd&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark&bg_color=00000000&icon_color=2F81F7">
-    <img alt="Ethan Baudrand's GitHub statistics: total stars, commits, pull requests and issues" src="https://github-readme-stats.vercel.app/api?username=ethanbdrd&show_icons=true&include_all_commits=true&hide_border=true&theme=default&bg_color=00000000&icon_color=2F81F7">
-  </picture>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ethanbdrd&layout=compact&langs_count=6&hide=html,css&hide_border=true&theme=github_dark&bg_color=00000000">
-    <img alt="Most used programming languages across Ethan Baudrand's repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ethanbdrd&layout=compact&langs_count=6&hide=html,css&hide_border=true&theme=default&bg_color=00000000">
-  </picture>
-
 </div>
 
 ## Contact
