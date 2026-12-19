@@ -109,7 +109,7 @@ Open to **freelance work and collaborations**, mainly full-stack SaaS and automa
 
 <p>
   <img alt="LinkedIn, currently in development" src="https://img.shields.io/badge/LinkedIn-in_progress-8B949E?style=flat-square&logo=linkedin&logoColor=white">
-  <img alt="Email, currently in development" src="https://img.shields.io/badge/Email-in_progress-8B949E?style=flat-square&logo=gmail&logoColor=white">
+  <img alt="Email" src="https://img.shields.io/badge/Email-<a href="mailto:than.baudrand@proton.me><img alt="Email Ethan Baudrand" src="https://img.shields.io/badge/Email-me-30363D?style=flat-square&logo=gmail&logoColor=white"></a>-8B949E?style=flat-square&logo=gmail&logoColor=white">
 </p>
 
 <!-- ============================================================
@@ -117,7 +117,6 @@ Open to **freelance work and collaborations**, mainly full-stack SaaS and automa
      par la ligne correspondante, une fois le lien créé.
 
 <a href="https://www.linkedin.com/in/TON-PSEUDO/"><img alt="Ethan Baudrand on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ethan_Baudrand-30363D?style=flat-square&logo=linkedin&logoColor=white"></a>
-<a href="mailto:than.baudrand@proton.me><img alt="Email Ethan Baudrand" src="https://img.shields.io/badge/Email-me-30363D?style=flat-square&logo=gmail&logoColor=white"></a>
 
      SI PIPELINE CLIPS EST PRIVÉ — remplace la ligne titre du projet par :
 **Pipeline Clips** — *private*
